@@ -5,7 +5,7 @@ import zlib from 'zlib';
 import { promisify } from 'util';
 import getConfig from "../config";
 const gzip = promisify(zlib.gzip);
-const re = /video\.bsky\.app\/watch\/(did.*?)\//gm;
+const re = /video\.bsky\.app\/watch\/(did.*?)\//m;
 export default async function ConvertVideo(video:AppBskyEmbedVideo.View) : Promise<VideoMedia[]>{
     const config = getConfig();
 
