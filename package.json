@@ -11,10 +11,10 @@
   },
   "devDependencies": {
     "@cloudflare/vitest-pool-workers": "^0.5.2",
-    "@cloudflare/workers-types": "^4.20241022.0",
+    "@cloudflare/workers-types": "^5.20261128.1",
     "typescript": "^5.5.2",
     "vitest": "2.0.5",
-    "wrangler": "^3.82.0"
+    "wrangler": "^4.169.0"
   },
   "dependencies": {
     "@atproto/api": "^0.20.44",
